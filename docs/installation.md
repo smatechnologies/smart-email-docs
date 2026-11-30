@@ -129,18 +129,28 @@ Choose the path that matches your environment.
 
 #### Path A: SMArtEmail email account also has administrator privileges for Outlook
 
+To grant consent with the SMArtEmail account, complete the following steps:
+
 1. Select **Next**.
-2. A web browser opens a Microsoft Login page; select your SMArtEmail account.
+2. A web browser opens a Microsoft login page. Log in with your SMArtEmail account.
 3. Review the claims requested and select the option to give administrator consent.
+
+SMArt Email stores the token for your SMArtEmail account.
 
 #### Path B: An administrator needs to grant access for the SMArtEmail account
 
-1. Select the option labeled **Do Not Associate or Store Account**.
-2. A web browser opens a Microsoft Login page; select your SMArtEmail account.
-3. Review the claims requested and select the option to give administrator consent.
-4. Open a command prompt and go to the SMArtEmail installation directory.
+Use this path when the SMArtEmail account does not have administrator privileges. An Exchange administrator logs in once to grant consent, and then you log in with the SMArtEmail account to create the token SMArt Email uses.
+
+To grant consent through an administrator, complete the following steps:
+
+1. Select the **Do Not Associate or Store Account** option.
+2. A web browser opens a Microsoft login page. Have your Exchange administrator log in with their administrator account.
+3. Have the administrator review the claims requested and select the option to give administrator consent. Because the account is not stored or associated, SMArt Email does not save the administrator account as the SMArtEmail mailbox.
+4. After the installation completes, open a command prompt and go to the SMArtEmail installation directory.
 5. Run `SMArtEmail.exe --renewMsalToken`.
-6. A web browser opens a Microsoft Login page; select your SMArtEmail account.
+6. A web browser opens a Microsoft login page. Log in with your SMArtEmail account (the mailbox account).
+
+SMArt Email stores the token for your SMArtEmail account. This is the account SMArt Email uses to read the mailbox.
 
 ### 4. Verify the installation
 
